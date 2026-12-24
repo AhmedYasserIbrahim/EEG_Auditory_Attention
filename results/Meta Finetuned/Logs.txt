@@ -1,0 +1,561 @@
+9.1s 1 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+9.1s 2 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+9.1s 3 0.00s - to python to disable frozen modules.
+9.1s 4 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+9.7s 5 0.00s - Debugger warning: It seems that frozen modules are being used, which may
+9.7s 6 0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+9.7s 7 0.00s - to python to disable frozen modules.
+9.7s 8 0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+12.2s 9 Collecting universal-brain
+12.3s 10 Downloading universal_brain-0.1.1-py3-none-any.whl.metadata (14 kB)
+12.3s 11 Collecting neuraltrain==0.5.0 (from neuraltrain[pretrain]==0.5.0->universal-brain)
+12.4s 12 Downloading neuraltrain-0.5.0-py3-none-any.whl.metadata (7.1 kB)
+12.4s 13 Collecting neuralbench==0.5.0 (from universal-brain)
+12.4s 14 Downloading neuralbench-0.5.0-py3-none-any.whl.metadata (9.0 kB)
+12.5s 15 Collecting neuralset==0.5.0 (from universal-brain)
+12.5s 16 Downloading neuralset-0.5.0-py3-none-any.whl.metadata (5.0 kB)
+12.6s 17 Collecting neuralfetch==0.5.0 (from universal-brain)
+12.6s 18 Downloading neuralfetch-0.5.0-py3-none-any.whl.metadata (5.5 kB)
+12.6s 19 Collecting exca>=0.6.2 (from universal-brain)
+12.7s 20 Downloading exca-0.6.2-py3-none-any.whl.metadata (5.4 kB)
+12.7s 21 Requirement already satisfied: nilearn in /usr/local/lib/python3.13/dist-packages (from universal-brain) (0.14.1)
+12.7s 22 Requirement already satisfied: pyyaml in /usr/local/lib/python3.13/dist-packages (from universal-brain) (6.0.3)
+12.7s 23 Requirement already satisfied: tqdm in /usr/local/lib/python3.13/dist-packages (from universal-brain) (4.67.3)
+12.7s 24 Collecting adjustText (from neuralbench==0.5.0->universal-brain)
+12.7s 25 Downloading adjusttext-1.4.0-py3-none-any.whl.metadata (3.4 kB)
+13.0s 26 Collecting braindecode>=2.1.0 (from braindecode[hub]>=2.1.0->neuralbench==0.5.0->universal-brain)
+13.0s 27 Downloading braindecode-2.1.0-py3-none-any.whl.metadata (11 kB)
+13.0s 28 Requirement already satisfied: cloudpickle in /usr/local/lib/python3.13/dist-packages (from neuralbench==0.5.0->universal-brain) (3.1.2)
+13.1s 29 Collecting lightning>=2.0.8 (from neuralbench==0.5.0->universal-brain)
+13.1s 30 Downloading lightning-2.6.6-py3-none-any.whl.metadata (45 kB)
+13.2s 31 Requirement already satisfied: peft>=0.13 in /usr/local/lib/python3.13/dist-packages (from neuralbench==0.5.0->universal-brain) (0.21.2)
+13.2s 32 Requirement already satisfied: transformers>=4.43 in /usr/local/lib/python3.13/dist-packages (from neuralbench==0.5.0->universal-brain) (5.20.2)
+13.2s 33 Collecting pyriemann>=0.6 (from neuralbench==0.5.0->universal-brain)
+13.2s 34 Downloading pyriemann-0.12-py2.py3-none-any.whl.metadata (10.0 kB)
+13.3s 35 Requirement already satisfied: safetensors in /usr/local/lib/python3.13/dist-packages (from neuralbench==0.5.0->universal-brain) (0.8.0)
+13.3s 36 Requirement already satisfied: scikit-learn in /usr/local/lib/python3.13/dist-packages (from neuralbench==0.5.0->universal-brain) (1.6.1)
+13.3s 37 Requirement already satisfied: scipy in /usr/local/lib/python3.13/dist-packages (from neuralbench==0.5.0->universal-brain) (1.16.3)
+13.3s 38 Requirement already satisfied: seaborn in /usr/local/lib/python3.13/dist-packages (from neuralbench==0.5.0->universal-brain) (0.13.2)
+13.3s 39 Requirement already satisfied: torchinfo in /usr/local/lib/python3.13/dist-packages (from neuralbench==0.5.0->universal-brain) (1.8.0)
+13.3s 40 Requirement already satisfied: torch>=2.5.1 in /usr/local/lib/python3.13/dist-packages (from neuralbench==0.5.0->universal-brain) (2.11.0+cu130)
+13.3s 41 Requirement already satisfied: torchaudio>=2.5.1 in /usr/local/lib/python3.13/dist-packages (from neuralbench==0.5.0->universal-brain) (2.11.0+cu130)
+13.3s 42 Requirement already satisfied: torchvision>=0.20.1 in /usr/local/lib/python3.13/dist-packages (from neuralbench==0.5.0->universal-brain) (0.26.0+cu130)
+13.4s 43 Collecting vector-quantize-pytorch>=1.32 (from neuralbench==0.5.0->universal-brain)
+13.4s 44 Downloading vector_quantize_pytorch-1.34.5-py3-none-any.whl.metadata (39 kB)
+13.4s 45 Requirement already satisfied: h5py in /usr/local/lib/python3.13/dist-packages (from neuralfetch==0.5.0->universal-brain) (3.14.0)
+13.4s 46 Collecting pybv>=0.7.3 (from neuralfetch==0.5.0->universal-brain)
+13.5s 47 Downloading pybv-0.8.1-py3-none-any.whl.metadata (14 kB)
+13.5s 48 Collecting mne_bids>=0.19 (from neuralfetch==0.5.0->universal-brain)
+13.5s 49 Downloading mne_bids-0.21.0-py3-none-any.whl.metadata (8.7 kB)
+13.6s 50 Requirement already satisfied: pandas>=2.2.2 in /usr/local/lib/python3.13/dist-packages (from neuralset==0.5.0->universal-brain) (2.3.3)
+13.6s 51 Requirement already satisfied: numpy>=2.1 in /usr/local/lib/python3.13/dist-packages (from neuralset==0.5.0->universal-brain) (2.1.3)
+13.6s 52 Requirement already satisfied: pyarrow>=17.0.0 in /usr/local/lib/python3.13/dist-packages (from neuralset==0.5.0->universal-brain) (23.0.1)
+13.6s 53 Requirement already satisfied: mne>=1.13 in /usr/local/lib/python3.13/dist-packages (from neuralset==0.5.0->universal-brain) (1.13.2)
+13.6s 54 Requirement already satisfied: nibabel<5.5,>=5.1.0 in /usr/local/lib/python3.13/dist-packages (from neuralset==0.5.0->universal-brain) (5.4.2)
+14.7s 55 Collecting rapidfuzz (from neuralset==0.5.0->universal-brain)
+14.7s 56 Downloading rapidfuzz-4.0.1-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (7.5 kB)
+14.7s 57 Requirement already satisfied: packaging in /usr/local/lib/python3.13/dist-packages (from neuralset==0.5.0->universal-brain) (26.3)
+14.7s 58 Requirement already satisfied: ujson in /usr/local/lib/python3.13/dist-packages (from neuralset==0.5.0->universal-brain) (6.1.0)
+14.7s 59 Collecting torchtitan<0.3,>=0.2.2 (from neuraltrain==0.5.0->neuraltrain[pretrain]==0.5.0->universal-brain)
+14.7s 60 Downloading torchtitan-0.2.2-py3-none-any.whl.metadata (13 kB)
+14.8s 61 Collecting tyro (from neuraltrain==0.5.0->neuraltrain[pretrain]==0.5.0->universal-brain)
+14.8s 62 Downloading tyro-1.0.17-py3-none-any.whl.metadata (12 kB)
+14.9s 63 Requirement already satisfied: pydantic>=2.5.0 in /usr/local/lib/python3.13/dist-packages (from neuraltrain==0.5.0->neuraltrain[pretrain]==0.5.0->universal-brain) (2.14.1)
+14.9s 64 Requirement already satisfied: einops in /usr/local/lib/python3.13/dist-packages (from neuraltrain==0.5.0->neuraltrain[pretrain]==0.5.0->universal-brain) (0.8.2)
+14.9s 65 Requirement already satisfied: torchmetrics>=1.1.2 in /usr/local/lib/python3.13/dist-packages (from neuraltrain==0.5.0->neuraltrain[pretrain]==0.5.0->universal-brain) (1.9.0)
+14.9s 66 Requirement already satisfied: huggingface_hub in /usr/local/lib/python3.13/dist-packages (from neuraltrain[pretrain]==0.5.0->universal-brain) (1.33.0)
+14.9s 67 Requirement already satisfied: matplotlib in /usr/local/lib/python3.13/dist-packages (from neuraltrain[pretrain]==0.5.0->universal-brain) (3.10.0)
+14.9s 68 Collecting submitit>=1.5.1 (from exca>=0.6.2->universal-brain)
+14.9s 69 Downloading submitit-1.5.4-py3-none-any.whl.metadata (7.4 kB)
+14.9s 70 Requirement already satisfied: orjson in /usr/local/lib/python3.13/dist-packages (from exca>=0.6.2->universal-brain) (3.13.0)
+15.0s 71 Collecting openneuro-py>=2026.7.1 (from neuralfetch[quickstart]~=0.5.0->neuralbench==0.5.0->universal-brain)
+15.0s 72 Downloading openneuro_py-2026.9.1-py3-none-any.whl.metadata (8.3 kB)
+15.1s 73 Collecting praatio (from neuralfetch[quickstart]~=0.5.0->neuralbench==0.5.0->universal-brain)
+15.1s 74 Downloading praatio-6.2.2-py3-none-any.whl.metadata (9.9 kB)
+15.1s 75 Collecting pyunpack (from neuralfetch[quickstart]~=0.5.0->neuralbench==0.5.0->universal-brain)
+15.1s 76 Downloading pyunpack-0.3-py2.py3-none-any.whl.metadata (863 bytes)
+15.1s 77 Requirement already satisfied: boto3 in /usr/local/lib/python3.13/dist-packages (from neuralfetch[quickstart]~=0.5.0->neuralbench==0.5.0->universal-brain) (1.44.4)
+15.2s 78 Collecting osfclient>=0.0.5 (from neuralfetch[quickstart]~=0.5.0->neuralbench==0.5.0->universal-brain)
+15.2s 79 Downloading osfclient-0.0.5-py2.py3-none-any.whl.metadata (5.5 kB)
+15.8s 80 Collecting awscli (from neuralfetch[quickstart]~=0.5.0->neuralbench==0.5.0->universal-brain)
+15.8s 81 Downloading awscli-1.46.3-py3-none-any.whl.metadata (12 kB)
+15.9s 82 Collecting synapseclient (from neuralfetch[quickstart]~=0.5.0->neuralbench==0.5.0->universal-brain)
+15.9s 83 Downloading synapseclient-4.15.0-py3-none-any.whl.metadata (24 kB)
+16.0s 84 Collecting vit_pytorch (from neuraltrain[models]~=0.5.0->neuralbench==0.5.0->universal-brain)
+16.1s 85 Downloading vit_pytorch-1.27.5-py3-none-any.whl.metadata (85 kB)
+16.1s 86 Requirement already satisfied: timm>=1.0.23 in /usr/local/lib/python3.13/dist-packages (from neuraltrain[models]~=0.5.0->neuralbench==0.5.0->universal-brain) (1.0.30)
+16.1s 87 Requirement already satisfied: torchdata>=0.8.0 in /usr/local/lib/python3.13/dist-packages (from torchtitan<0.3,>=0.2.2->neuraltrain==0.5.0->neuraltrain[pretrain]==0.5.0->universal-brain) (0.11.0)
+16.1s 88 Requirement already satisfied: datasets>=2.21.0 in /usr/local/lib/python3.13/dist-packages (from torchtitan<0.3,>=0.2.2->neuraltrain==0.5.0->neuraltrain[pretrain]==0.5.0->universal-brain) (4.8.5)
+16.1s 89 Requirement already satisfied: tokenizers in /usr/local/lib/python3.13/dist-packages (from torchtitan<0.3,>=0.2.2->neuraltrain==0.5.0->neuraltrain[pretrain]==0.5.0->universal-brain) (0.23.3)
+16.2s 90 Collecting tomli>=1.1.0 (from torchtitan<0.3,>=0.2.2->neuraltrain==0.5.0->neuraltrain[pretrain]==0.5.0->universal-brain)
+16.2s 91 Downloading tomli-2.5.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (10 kB)
+16.2s 92 Requirement already satisfied: fsspec in /usr/local/lib/python3.13/dist-packages (from torchtitan<0.3,>=0.2.2->neuraltrain==0.5.0->neuraltrain[pretrain]==0.5.0->universal-brain) (2025.12.0)
+16.2s 93 Requirement already satisfied: tensorboard in /usr/local/lib/python3.13/dist-packages (from torchtitan<0.3,>=0.2.2->neuraltrain==0.5.0->neuraltrain[pretrain]==0.5.0->universal-brain) (2.21.0)
+16.2s 94 Requirement already satisfied: pillow in /usr/local/lib/python3.13/dist-packages (from torchtitan<0.3,>=0.2.2->neuraltrain==0.5.0->neuraltrain[pretrain]==0.5.0->universal-brain) (13.0.0)
+16.2s 95 Collecting skorch>=1.3.1 (from braindecode>=2.1.0->braindecode[hub]>=2.1.0->neuralbench==0.5.0->universal-brain)
+16.3s 96 Downloading skorch-1.4.0-py3-none-any.whl.metadata (11 kB)
+16.3s 97 Requirement already satisfied: joblib in /usr/local/lib/python3.13/dist-packages (from braindecode>=2.1.0->braindecode[hub]>=2.1.0->neuralbench==0.5.0->universal-brain) (1.6.0)
+16.3s 98 Requirement already satisfied: jinja2 in /usr/local/lib/python3.13/dist-packages (from braindecode>=2.1.0->braindecode[hub]>=2.1.0->neuralbench==0.5.0->universal-brain) (3.1.6)
+16.3s 99 Collecting wfdb>=4.3.1 (from braindecode>=2.1.0->braindecode[hub]>=2.1.0->neuralbench==0.5.0->universal-brain)
+16.3s 100 Downloading wfdb-6.3.0-py3-none-any.whl.metadata (8.1 kB)
+16.4s 101 Collecting docstring_inheritance (from braindecode>=2.1.0->braindecode[hub]>=2.1.0->neuralbench==0.5.0->universal-brain)
+16.4s 102 Downloading docstring_inheritance-3.0.0-py3-none-any.whl.metadata (10 kB)
+16.5s 103 Collecting zarr>=3.1 (from braindecode[hub]>=2.1.0->neuralbench==0.5.0->universal-brain)
+16.5s 104 Downloading zarr-3.5.0-py3-none-any.whl.metadata (6.2 kB)
+16.5s 105 Requirement already satisfied: filelock in /usr/local/lib/python3.13/dist-packages (from datasets>=2.21.0->torchtitan<0.3,>=0.2.2->neuraltrain==0.5.0->neuraltrain[pretrain]==0.5.0->universal-brain) (4.2.4)
+16.5s 106 Requirement already satisfied: dill<0.4.2,>=0.3.0 in /usr/local/lib/python3.13/dist-packages (from datasets>=2.21.0->torchtitan<0.3,>=0.2.2->neuraltrain==0.5.0->neuraltrain[pretrain]==0.5.0->universal-brain) (0.4.1)
+16.5s 107 Requirement already satisfied: requests>=2.32.2 in /usr/local/lib/python3.13/dist-packages (from datasets>=2.21.0->torchtitan<0.3,>=0.2.2->neuraltrain==0.5.0->neuraltrain[pretrain]==0.5.0->universal-brain) (2.34.2)
+16.5s 108 Requirement already satisfied: httpx<1.0.0 in /usr/local/lib/python3.13/dist-packages (from datasets>=2.21.0->torchtitan<0.3,>=0.2.2->neuraltrain==0.5.0->neuraltrain[pretrain]==0.5.0->universal-brain) (0.28.1)
+16.5s 109 Requirement already satisfied: xxhash in /usr/local/lib/python3.13/dist-packages (from datasets>=2.21.0->torchtitan<0.3,>=0.2.2->neuraltrain==0.5.0->neuraltrain[pretrain]==0.5.0->universal-brain) (4.0.2)
+16.5s 110 Requirement already satisfied: multiprocess<0.70.20 in /usr/local/lib/python3.13/dist-packages (from datasets>=2.21.0->torchtitan<0.3,>=0.2.2->neuraltrain==0.5.0->neuraltrain[pretrain]==0.5.0->universal-brain) (0.70.19)
+16.5s 111 Requirement already satisfied: aiohttp!=4.0.0a0,!=4.0.0a1 in /usr/local/lib/python3.13/dist-packages (from fsspec[http]<=2026.2.0,>=2023.1.0->datasets>=2.21.0->torchtitan<0.3,>=0.2.2->neuraltrain==0.5.0->neuraltrain[pretrain]==0.5.0->universal-brain) (3.14.5)
+16.5s 112 Requirement already satisfied: anyio in /usr/local/lib/python3.13/dist-packages (from httpx<1.0.0->datasets>=2.21.0->torchtitan<0.3,>=0.2.2->neuraltrain==0.5.0->neuraltrain[pretrain]==0.5.0->universal-brain) (4.15.1)
+16.5s 113 Requirement already satisfied: certifi in /usr/local/lib/python3.13/dist-packages (from httpx<1.0.0->datasets>=2.21.0->torchtitan<0.3,>=0.2.2->neuraltrain==0.5.0->neuraltrain[pretrain]==0.5.0->universal-brain) (2026.10.23)
+16.5s 114 Requirement already satisfied: httpcore==1.* in /usr/local/lib/python3.13/dist-packages (from httpx<1.0.0->datasets>=2.21.0->torchtitan<0.3,>=0.2.2->neuraltrain==0.5.0->neuraltrain[pretrain]==0.5.0->universal-brain) (1.0.9)
+16.5s 115 Requirement already satisfied: idna in /usr/local/lib/python3.13/dist-packages (from httpx<1.0.0->datasets>=2.21.0->torchtitan<0.3,>=0.2.2->neuraltrain==0.5.0->neuraltrain[pretrain]==0.5.0->universal-brain) (3.20)
+16.5s 116 Requirement already satisfied: h11>=0.16 in /usr/local/lib/python3.13/dist-packages (from httpcore==1.*->httpx<1.0.0->datasets>=2.21.0->torchtitan<0.3,>=0.2.2->neuraltrain==0.5.0->neuraltrain[pretrain]==0.5.0->universal-brain) (0.16.0)
+16.5s 117 Requirement already satisfied: click<9.0.0,>=8.4.2 in /usr/local/lib/python3.13/dist-packages (from huggingface_hub->neuraltrain[pretrain]==0.5.0->universal-brain) (8.5.0)
+16.5s 118 Requirement already satisfied: hf-xet<2.0.0,>=1.6.0 in /usr/local/lib/python3.13/dist-packages (from huggingface_hub->neuraltrain[pretrain]==0.5.0->universal-brain) (1.7.0)
+16.6s 119 Requirement already satisfied: typing-extensions>=4.1.0 in /usr/local/lib/python3.13/dist-packages (from huggingface_hub->neuraltrain[pretrain]==0.5.0->universal-brain) (4.16.0)
+16.6s 120 Requirement already satisfied: aiohappyeyeballs>=2.5.0 in /usr/local/lib/python3.13/dist-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2026.2.0,>=2023.1.0->datasets>=2.21.0->torchtitan<0.3,>=0.2.2->neuraltrain==0.5.0->neuraltrain[pretrain]==0.5.0->universal-brain) (2.7.1)
+16.6s 121 Requirement already satisfied: aiosignal>=1.4.0 in /usr/local/lib/python3.13/dist-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2026.2.0,>=2023.1.0->datasets>=2.21.0->torchtitan<0.3,>=0.2.2->neuraltrain==0.5.0->neuraltrain[pretrain]==0.5.0->universal-brain) (1.4.0)
+16.6s 122 Requirement already satisfied: attrs>=17.3.0 in /usr/local/lib/python3.13/dist-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2026.2.0,>=2023.1.0->datasets>=2.21.0->torchtitan<0.3,>=0.2.2->neuraltrain==0.5.0->neuraltrain[pretrain]==0.5.0->universal-brain) (26.1.0)
+16.6s 123 Requirement already satisfied: frozenlist>=1.1.1 in /usr/local/lib/python3.13/dist-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2026.2.0,>=2023.1.0->datasets>=2.21.0->torchtitan<0.3,>=0.2.2->neuraltrain==0.5.0->neuraltrain[pretrain]==0.5.0->universal-brain) (1.8.0)
+16.6s 124 Requirement already satisfied: multidict<8.0,>=4.5 in /usr/local/lib/python3.13/dist-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2026.2.0,>=2023.1.0->datasets>=2.21.0->torchtitan<0.3,>=0.2.2->neuraltrain==0.5.0->neuraltrain[pretrain]==0.5.0->universal-brain) (7.2.0)
+16.6s 125 Requirement already satisfied: propcache>=0.2.0 in /usr/local/lib/python3.13/dist-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2026.2.0,>=2023.1.0->datasets>=2.21.0->torchtitan<0.3,>=0.2.2->neuraltrain==0.5.0->neuraltrain[pretrain]==0.5.0->universal-brain) (0.5.4)
+16.6s 126 Requirement already satisfied: yarl<2.0,>=1.25.1 in /usr/local/lib/python3.13/dist-packages (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2026.2.0,>=2023.1.0->datasets>=2.21.0->torchtitan<0.3,>=0.2.2->neuraltrain==0.5.0->neuraltrain[pretrain]==0.5.0->universal-brain) (1.25.1)
+16.6s 127 Requirement already satisfied: lightning-utilities<2.0,>=0.10.0 in /usr/local/lib/python3.13/dist-packages (from lightning>=2.0.8->neuralbench==0.5.0->universal-brain) (0.15.3)
+16.6s 128 Requirement already satisfied: pytorch-lightning in /usr/local/lib/python3.13/dist-packages (from lightning>=2.0.8->neuralbench==0.5.0->universal-brain) (2.6.6)
+16.6s 129 Requirement already satisfied: setuptools<82 in /usr/local/lib/python3.13/dist-packages (from torch>=2.5.1->neuralbench==0.5.0->universal-brain) (81.0.0)
+16.6s 130 Requirement already satisfied: sympy>=1.13.3 in /usr/local/lib/python3.13/dist-packages (from torch>=2.5.1->neuralbench==0.5.0->universal-brain) (1.14.0)
+16.6s 131 Requirement already satisfied: networkx>=2.5.1 in /usr/local/lib/python3.13/dist-packages (from torch>=2.5.1->neuralbench==0.5.0->universal-brain) (3.7)
+16.6s 132 Requirement already satisfied: cuda-toolkit==13.0.2 in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch>=2.5.1->neuralbench==0.5.0->universal-brain) (13.0.2)
+16.6s 133 Requirement already satisfied: cuda-bindings<14,>=13.0.3 in /usr/local/lib/python3.13/dist-packages (from torch>=2.5.1->neuralbench==0.5.0->universal-brain) (13.0.3)
+16.6s 134 Requirement already satisfied: nvidia-cudnn-cu13==9.19.0.56 in /usr/local/lib/python3.13/dist-packages (from torch>=2.5.1->neuralbench==0.5.0->universal-brain) (9.19.0.56)
+16.6s 135 Requirement already satisfied: nvidia-cusparselt-cu13==0.8.0 in /usr/local/lib/python3.13/dist-packages (from torch>=2.5.1->neuralbench==0.5.0->universal-brain) (0.8.0)
+16.6s 136 Requirement already satisfied: nvidia-nccl-cu13==2.28.9 in /usr/local/lib/python3.13/dist-packages (from torch>=2.5.1->neuralbench==0.5.0->universal-brain) (2.28.9)
+16.6s 137 Requirement already satisfied: nvidia-nvshmem-cu13==3.4.5 in /usr/local/lib/python3.13/dist-packages (from torch>=2.5.1->neuralbench==0.5.0->universal-brain) (3.4.5)
+16.6s 138 Requirement already satisfied: triton==3.6.0 in /usr/local/lib/python3.13/dist-packages (from torch>=2.5.1->neuralbench==0.5.0->universal-brain) (3.6.0)
+16.6s 139 Requirement already satisfied: nvidia-cublas==13.1.0.3.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch>=2.5.1->neuralbench==0.5.0->universal-brain) (13.1.0.3)
+16.6s 140 Requirement already satisfied: nvidia-cuda-runtime==13.0.96.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch>=2.5.1->neuralbench==0.5.0->universal-brain) (13.0.96)
+16.6s 141 Requirement already satisfied: nvidia-cufft==12.0.0.61.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch>=2.5.1->neuralbench==0.5.0->universal-brain) (12.0.0.61)
+16.6s 142 Requirement already satisfied: nvidia-cufile==1.15.1.6.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch>=2.5.1->neuralbench==0.5.0->universal-brain) (1.15.1.6)
+16.6s 143 Requirement already satisfied: nvidia-cuda-cupti==13.0.85.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch>=2.5.1->neuralbench==0.5.0->universal-brain) (13.0.85)
+16.6s 144 Requirement already satisfied: nvidia-curand==10.4.0.35.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch>=2.5.1->neuralbench==0.5.0->universal-brain) (10.4.0.35)
+16.6s 145 Requirement already satisfied: nvidia-cusolver==12.0.4.66.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch>=2.5.1->neuralbench==0.5.0->universal-brain) (12.0.4.66)
+16.6s 146 Requirement already satisfied: nvidia-cusparse==12.6.3.3.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch>=2.5.1->neuralbench==0.5.0->universal-brain) (12.6.3.3)
+16.6s 147 Requirement already satisfied: nvidia-nvjitlink==13.0.88.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch>=2.5.1->neuralbench==0.5.0->universal-brain) (13.0.88)
+16.6s 148 Requirement already satisfied: nvidia-cuda-nvrtc==13.0.88.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch>=2.5.1->neuralbench==0.5.0->universal-brain) (13.0.88)
+16.6s 149 Requirement already satisfied: nvidia-nvtx==13.0.85.* in /usr/local/lib/python3.13/dist-packages (from cuda-toolkit[cublas,cudart,cufft,cufile,cupti,curand,cusolver,cusparse,nvjitlink,nvrtc,nvtx]==13.0.2; platform_system == "Linux"->torch>=2.5.1->neuralbench==0.5.0->universal-brain) (13.0.85)
+16.7s 150 Requirement already satisfied: cuda-pathfinder~=1.1 in /usr/local/lib/python3.13/dist-packages (from cuda-bindings<14,>=13.0.3->torch>=2.5.1->neuralbench==0.5.0->universal-brain) (1.8.4)
+16.7s 151 Requirement already satisfied: decorator>=5.1 in /usr/local/lib/python3.13/dist-packages (from mne>=1.13->neuralset==0.5.0->universal-brain) (5.3.1)
+16.7s 152 Requirement already satisfied: lazy-loader>=0.3 in /usr/local/lib/python3.13/dist-packages (from mne>=1.13->neuralset==0.5.0->universal-brain) (0.6)
+16.7s 153 Requirement already satisfied: pooch>=1.5 in /usr/local/lib/python3.13/dist-packages (from mne>=1.13->neuralset==0.5.0->universal-brain) (1.9.0)
+16.8s 154 Requirement already satisfied: MarkupSafe>=2.0 in /usr/local/lib/python3.13/dist-packages (from jinja2->braindecode>=2.1.0->braindecode[hub]>=2.1.0->neuralbench==0.5.0->universal-brain) (3.0.4)
+16.8s 155 Requirement already satisfied: contourpy>=1.0.1 in /usr/local/lib/python3.13/dist-packages (from matplotlib->neuraltrain[pretrain]==0.5.0->universal-brain) (1.4.0)
+16.8s 156 Requirement already satisfied: cycler>=0.10 in /usr/local/lib/python3.13/dist-packages (from matplotlib->neuraltrain[pretrain]==0.5.0->universal-brain) (0.12.1)
+16.8s 157 Requirement already satisfied: fonttools>=4.22.0 in /usr/local/lib/python3.13/dist-packages (from matplotlib->neuraltrain[pretrain]==0.5.0->universal-brain) (4.67.0)
+16.8s 158 Requirement already satisfied: kiwisolver>=1.3.1 in /usr/local/lib/python3.13/dist-packages (from matplotlib->neuraltrain[pretrain]==0.5.0->universal-brain) (1.5.1)
+16.8s 159 Requirement already satisfied: pyparsing>=2.3.1 in /usr/local/lib/python3.13/dist-packages (from matplotlib->neuraltrain[pretrain]==0.5.0->universal-brain) (3.3.3)
+16.8s 160 Requirement already satisfied: python-dateutil>=2.7 in /usr/local/lib/python3.13/dist-packages (from matplotlib->neuraltrain[pretrain]==0.5.0->universal-brain) (2.9.0.post0)
+16.8s 161 Requirement already satisfied: aiofiles in /usr/local/lib/python3.13/dist-packages (from openneuro-py>=2026.7.1->neuralfetch[quickstart]~=0.5.0->neuralbench==0.5.0->universal-brain) (25.1.0)
+16.9s 162 Collecting niquests>=3.7.2 (from openneuro-py>=2026.7.1->neuralfetch[quickstart]~=0.5.0->neuralbench==0.5.0->universal-brain)
+16.9s 163 Downloading niquests-3.21.6-py3-none-any.whl.metadata (10 kB)
+16.9s 164 Requirement already satisfied: platformdirs in /usr/local/lib/python3.13/dist-packages (from openneuro-py>=2026.7.1->neuralfetch[quickstart]~=0.5.0->neuralbench==0.5.0->universal-brain) (4.13.5)
+16.9s 165 Requirement already satisfied: rich>=13.8 in /usr/local/lib/python3.13/dist-packages (from openneuro-py>=2026.7.1->neuralfetch[quickstart]~=0.5.0->neuralbench==0.5.0->universal-brain) (13.9.4)
+16.9s 166 Requirement already satisfied: typer>=0.24.0 in /usr/local/lib/python3.13/dist-packages (from openneuro-py>=2026.7.1->neuralfetch[quickstart]~=0.5.0->neuralbench==0.5.0->universal-brain) (0.27.3)
+16.9s 167 Collecting wcmatch>=10.1 (from openneuro-py>=2026.7.1->neuralfetch[quickstart]~=0.5.0->neuralbench==0.5.0->universal-brain)
+17.0s 168 Downloading wcmatch-13.0.2-py3-none-any.whl.metadata (6.0 kB)
+17.0s 169 Requirement already satisfied: charset-normalizer<4,>=2 in /usr/local/lib/python3.13/dist-packages (from niquests>=3.7.2->openneuro-py>=2026.7.1->neuralfetch[quickstart]~=0.5.0->neuralbench==0.5.0->universal-brain) (3.4.9)
+17.0s 170 Collecting urllib3-future<3,>=2.13.903 (from niquests>=3.7.2->openneuro-py>=2026.7.1->neuralfetch[quickstart]~=0.5.0->neuralbench==0.5.0->universal-brain)
+17.1s 171 Downloading urllib3_future-2.25.912-py3-none-any.whl.metadata (40 kB)
+17.3s 172 Collecting wassima<3,>=1.0.1 (from niquests>=3.7.2->openneuro-py>=2026.7.1->neuralfetch[quickstart]~=0.5.0->neuralbench==0.5.0->universal-brain)
+17.3s 173 Downloading wassima-2.1.5-py3-none-any.whl.metadata (5.6 kB)
+17.5s 174 Collecting jh2<6.0.0,>=5.0.3 (from urllib3-future<3,>=2.13.903->niquests>=3.7.2->openneuro-py>=2026.7.1->neuralfetch[quickstart]~=0.5.0->neuralbench==0.5.0->universal-brain)
+17.5s 175 Downloading jh2-5.0.15-cp311-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.0 kB)
+18.0s 176 Collecting qh3<3.0.0,>=1.5.4 (from urllib3-future<3,>=2.13.903->niquests>=3.7.2->openneuro-py>=2026.7.1->neuralfetch[quickstart]~=0.5.0->neuralbench==0.5.0->universal-brain)
+18.0s 177 Downloading qh3-2.1.2-cp37-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (3.9 kB)
+18.1s 178 Requirement already satisfied: six in /usr/local/lib/python3.13/dist-packages (from osfclient>=0.0.5->neuralfetch[quickstart]~=0.5.0->neuralbench==0.5.0->universal-brain) (1.17.0)
+18.1s 179 Requirement already satisfied: pytz>=2020.1 in /usr/local/lib/python3.13/dist-packages (from pandas>=2.2.2->neuralset==0.5.0->universal-brain) (2025.2)
+18.1s 180 Requirement already satisfied: tzdata>=2022.7 in /usr/local/lib/python3.13/dist-packages (from pandas>=2.2.2->neuralset==0.5.0->universal-brain) (2026.5)
+18.1s 181 Requirement already satisfied: psutil in /usr/local/lib/python3.13/dist-packages (from peft>=0.13->neuralbench==0.5.0->universal-brain) (5.9.5)
+18.1s 182 Requirement already satisfied: accelerate>=0.21.0 in /usr/local/lib/python3.13/dist-packages (from peft>=0.13->neuralbench==0.5.0->universal-brain) (1.15.0)
+18.1s 183 Requirement already satisfied: annotated-types>=0.6.0 in /usr/local/lib/python3.13/dist-packages (from pydantic>=2.5.0->neuraltrain==0.5.0->neuraltrain[pretrain]==0.5.0->universal-brain) (0.8.0)
+18.1s 184 Requirement already satisfied: pydantic-core==2.50.1 in /usr/local/lib/python3.13/dist-packages (from pydantic>=2.5.0->neuraltrain==0.5.0->neuraltrain[pretrain]==0.5.0->universal-brain) (2.50.1)
+18.1s 185 Requirement already satisfied: typing-inspection>=0.4.4 in /usr/local/lib/python3.13/dist-packages (from pydantic>=2.5.0->neuraltrain==0.5.0->neuraltrain[pretrain]==0.5.0->universal-brain) (0.4.4)
+18.2s 186 Collecting array-api-compat>=1.11 (from pyriemann>=0.6->neuralbench==0.5.0->universal-brain)
+18.2s 187 Downloading array_api_compat-1.16.0-py3-none-any.whl.metadata (1.4 kB)
+18.3s 188 Collecting array-api-extra>=0.6 (from pyriemann>=0.6->neuralbench==0.5.0->universal-brain)
+18.3s 189 Downloading array_api_extra-0.12.0-py3-none-any.whl.metadata (24 kB)
+18.3s 190 Requirement already satisfied: urllib3<3,>=1.26 in /usr/local/lib/python3.13/dist-packages (from requests>=2.32.2->datasets>=2.21.0->torchtitan<0.3,>=0.2.2->neuraltrain==0.5.0->neuraltrain[pretrain]==0.5.0->universal-brain) (2.8.0)
+18.3s 191 Requirement already satisfied: markdown-it-py>=2.2.0 in /usr/local/lib/python3.13/dist-packages (from rich>=13.8->openneuro-py>=2026.7.1->neuralfetch[quickstart]~=0.5.0->neuralbench==0.5.0->universal-brain) (4.2.0)
+18.3s 192 Requirement already satisfied: pygments<3.0.0,>=2.13.0 in /usr/local/lib/python3.13/dist-packages (from rich>=13.8->openneuro-py>=2026.7.1->neuralfetch[quickstart]~=0.5.0->neuralbench==0.5.0->universal-brain) (2.21.0)
+18.3s 193 Requirement already satisfied: mdurl~=0.1 in /usr/local/lib/python3.13/dist-packages (from markdown-it-py>=2.2.0->rich>=13.8->openneuro-py>=2026.7.1->neuralfetch[quickstart]~=0.5.0->neuralbench==0.5.0->universal-brain) (0.1.2)
+18.4s 194 Requirement already satisfied: threadpoolctl>=3.1.0 in /usr/local/lib/python3.13/dist-packages (from scikit-learn->neuralbench==0.5.0->universal-brain) (3.7.0)
+18.4s 195 Requirement already satisfied: tabulate>=0.7.7 in /usr/local/lib/python3.13/dist-packages (from skorch>=1.3.1->braindecode>=2.1.0->braindecode[hub]>=2.1.0->neuralbench==0.5.0->universal-brain) (0.9.0)
+18.4s 196 Requirement already satisfied: mpmath<1.4,>=1.1.0 in /usr/local/lib/python3.13/dist-packages (from sympy>=1.13.3->torch>=2.5.1->neuralbench==0.5.0->universal-brain) (1.3.0)
+18.4s 197 Requirement already satisfied: regex>=2025.10.22 in /usr/local/lib/python3.13/dist-packages (from transformers>=4.43->neuralbench==0.5.0->universal-brain) (2025.11.3)
+18.5s 198 Requirement already satisfied: shellingham>=1.3.0 in /usr/local/lib/python3.13/dist-packages (from typer>=0.24.0->openneuro-py>=2026.7.1->neuralfetch[quickstart]~=0.5.0->neuralbench==0.5.0->universal-brain) (1.5.4)
+18.5s 199 Requirement already satisfied: annotated-doc>=0.0.2 in /usr/local/lib/python3.13/dist-packages (from typer>=0.24.0->openneuro-py>=2026.7.1->neuralfetch[quickstart]~=0.5.0->neuralbench==0.5.0->universal-brain) (0.0.5)
+18.5s 200 Collecting einx>=0.3.0 (from vector-quantize-pytorch>=1.32->neuralbench==0.5.0->universal-brain)
+18.5s 201 Downloading einx-0.4.3-py3-none-any.whl.metadata (6.9 kB)
+18.6s 202 Collecting loguru (from vector-quantize-pytorch>=1.32->neuralbench==0.5.0->universal-brain)
+18.6s 203 Downloading loguru-0.8.0-py3-none-any.whl.metadata (23 kB)
+18.7s 204 Collecting torch-einops-utils>=0.1.42 (from vector-quantize-pytorch>=1.32->neuralbench==0.5.0->universal-brain)
+18.7s 205 Downloading torch_einops_utils-0.2.11-py3-none-any.whl.metadata (6.7 kB)
+18.7s 206 Requirement already satisfied: frozendict in /usr/local/lib/python3.13/dist-packages (from einx>=0.3.0->vector-quantize-pytorch>=1.32->neuralbench==0.5.0->universal-brain) (2.4.7)
+18.7s 207 Collecting bracex>=3.4 (from wcmatch>=10.1->openneuro-py>=2026.7.1->neuralfetch[quickstart]~=0.5.0->neuralbench==0.5.0->universal-brain)
+18.8s 208 Downloading bracex-3.4-py3-none-any.whl.metadata (3.3 kB)
+18.8s 209 Requirement already satisfied: soundfile>=0.13.1 in /usr/local/lib/python3.13/dist-packages (from wfdb>=4.3.1->braindecode>=2.1.0->braindecode[hub]>=2.1.0->neuralbench==0.5.0->universal-brain) (0.14.0)
+18.8s 210 Collecting physionet>=0.11.0 (from wfdb>=4.3.1->braindecode>=2.1.0->braindecode[hub]>=2.1.0->neuralbench==0.5.0->universal-brain)
+18.8s 211 Downloading physionet-0.11.0-py3-none-any.whl.metadata (37 kB)
+18.9s 212 Requirement already satisfied: openpyxl in /usr/local/lib/python3.13/dist-packages (from physionet>=0.11.0->wfdb>=4.3.1->braindecode>=2.1.0->braindecode[hub]>=2.1.0->neuralbench==0.5.0->universal-brain) (3.1.5)
+18.9s 213 Requirement already satisfied: botocore<1.45.0,>=1.44.4 in /usr/local/lib/python3.13/dist-packages (from boto3->neuralfetch[quickstart]~=0.5.0->neuralbench==0.5.0->universal-brain) (1.44.4)
+18.9s 214 Requirement already satisfied: jmespath<2.0.0,>=0.7.1 in /usr/local/lib/python3.13/dist-packages (from boto3->neuralfetch[quickstart]~=0.5.0->neuralbench==0.5.0->universal-brain) (1.1.0)
+18.9s 215 Requirement already satisfied: s3transfer<0.20.0,>=0.19.0 in /usr/local/lib/python3.13/dist-packages (from boto3->neuralfetch[quickstart]~=0.5.0->neuralbench==0.5.0->universal-brain) (0.19.3)
+18.9s 216 Requirement already satisfied: cffi>=1.0 in /usr/local/lib/python3.13/dist-packages (from soundfile>=0.13.1->wfdb>=4.3.1->braindecode>=2.1.0->braindecode[hub]>=2.1.0->neuralbench==0.5.0->universal-brain) (2.1.1)
+18.9s 217 Requirement already satisfied: pycparser in /usr/local/lib/python3.13/dist-packages (from cffi>=1.0->soundfile>=0.13.1->wfdb>=4.3.1->braindecode>=2.1.0->braindecode[hub]>=2.1.0->neuralbench==0.5.0->universal-brain) (3.12)
+18.9s 218 Collecting donfig>=0.8 (from zarr>=3.1->braindecode[hub]>=2.1.0->neuralbench==0.5.0->universal-brain)
+18.9s 219 Downloading donfig-0.8.1.post1-py3-none-any.whl.metadata (5.0 kB)
+19.0s 220 Requirement already satisfied: google-crc32c>=1.5 in /usr/local/lib/python3.13/dist-packages (from zarr>=3.1->braindecode[hub]>=2.1.0->neuralbench==0.5.0->universal-brain) (1.9.0)
+19.1s 221 Collecting msgspec>=0.19 (from zarr>=3.1->braindecode[hub]>=2.1.0->neuralbench==0.5.0->universal-brain)
+19.1s 222 Downloading msgspec-0.23.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (6.2 kB)
+19.3s 223 Collecting numcodecs>=0.18.0 (from zarr>=3.1->braindecode[hub]>=2.1.0->neuralbench==0.5.0->universal-brain)
+19.3s 224 Downloading numcodecs-0.18.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (3.3 kB)
+19.3s 225 Collecting docutils<=0.19,>=0.18.1 (from awscli->neuralfetch[quickstart]~=0.5.0->neuralbench==0.5.0->universal-brain)
+19.4s 226 Downloading docutils-0.19-py3-none-any.whl.metadata (2.7 kB)
+19.4s 227 Requirement already satisfied: colorama<0.4.7,>=0.2.5 in /usr/local/lib/python3.13/dist-packages (from awscli->neuralfetch[quickstart]~=0.5.0->neuralbench==0.5.0->universal-brain) (0.4.6)
+19.4s 228 Collecting rsa<4.8,>=3.1.2 (from awscli->neuralfetch[quickstart]~=0.5.0->neuralbench==0.5.0->universal-brain)
+19.4s 229 Downloading rsa-4.7.2-py3-none-any.whl.metadata (3.6 kB)
+19.4s 230 Requirement already satisfied: pyasn1>=0.1.3 in /usr/local/lib/python3.13/dist-packages (from rsa<4.8,>=3.1.2->awscli->neuralfetch[quickstart]~=0.5.0->neuralbench==0.5.0->universal-brain) (0.6.4)
+19.5s 231 Collecting lightning>=2.0.8 (from neuralbench==0.5.0->universal-brain)
+19.5s 232 Downloading lightning-2.6.1-py3-none-any.whl.metadata (44 kB)
+19.5s 233 Requirement already satisfied: wandb>=0.15.11 in /usr/local/lib/python3.13/dist-packages (from neuraltrain==0.5.0->neuraltrain[pretrain]==0.5.0->universal-brain) (0.28.1)
+19.5s 234 Requirement already satisfied: protobuf!=5.28.0,!=5.29.0,<8,>=5 in /usr/local/lib/python3.13/dist-packages (from wandb>=0.15.11->neuraltrain==0.5.0->neuraltrain[pretrain]==0.5.0->universal-brain) (7.36.2)
+19.6s 235 Requirement already satisfied: sentry-sdk>=2.0.0 in /usr/local/lib/python3.13/dist-packages (from wandb>=0.15.11->neuraltrain==0.5.0->neuraltrain[pretrain]==0.5.0->universal-brain) (2.73.0)
+19.6s 236 Requirement already satisfied: et-xmlfile in /usr/local/lib/python3.13/dist-packages (from openpyxl->physionet>=0.11.0->wfdb>=4.3.1->braindecode>=2.1.0->braindecode[hub]>=2.1.0->neuralbench==0.5.0->universal-brain) (2.0.0)
+19.7s 237 Collecting easyprocess (from pyunpack->neuralfetch[quickstart]~=0.5.0->neuralbench==0.5.0->universal-brain)
+19.7s 238 Downloading EasyProcess-1.1-py3-none-any.whl.metadata (855 bytes)
+19.7s 239 Collecting entrypoint2 (from pyunpack->neuralfetch[quickstart]~=0.5.0->neuralbench==0.5.0->universal-brain)
+19.7s 240 Downloading entrypoint2-1.1-py2.py3-none-any.whl.metadata (1.0 kB)
+19.9s 241 Collecting deprecated<2.0,>=1.2.4 (from synapseclient->neuralfetch[quickstart]~=0.5.0->neuralbench==0.5.0->universal-brain)
+19.9s 242 Downloading deprecated-1.3.1-py2.py3-none-any.whl.metadata (5.9 kB)
+19.9s 243 Requirement already satisfied: opentelemetry-api>=1.21.0 in /usr/local/lib/python3.13/dist-packages (from synapseclient->neuralfetch[quickstart]~=0.5.0->neuralbench==0.5.0->universal-brain) (1.42.1)
+19.9s 244 Requirement already satisfied: opentelemetry-sdk>=1.21.0 in /usr/local/lib/python3.13/dist-packages (from synapseclient->neuralfetch[quickstart]~=0.5.0->neuralbench==0.5.0->universal-brain) (1.42.1)
+19.9s 245 Collecting opentelemetry-exporter-otlp-proto-http>=1.21.0 (from synapseclient->neuralfetch[quickstart]~=0.5.0->neuralbench==0.5.0->universal-brain)
+19.9s 246 Downloading opentelemetry_exporter_otlp_proto_http-1.46.2-py3-none-any.whl.metadata (3.1 kB)
+20.0s 247 Collecting opentelemetry-instrumentation-httpx>=0.48b0 (from synapseclient->neuralfetch[quickstart]~=0.5.0->neuralbench==0.5.0->universal-brain)
+20.0s 248 Downloading opentelemetry_instrumentation_httpx-0.67b2-py3-none-any.whl.metadata (9.1 kB)
+20.1s 249 Collecting opentelemetry-instrumentation-requests>=0.48b0 (from synapseclient->neuralfetch[quickstart]~=0.5.0->neuralbench==0.5.0->universal-brain)
+20.1s 250 Downloading opentelemetry_instrumentation_requests-0.67b2-py3-none-any.whl.metadata (3.7 kB)
+20.2s 251 Collecting opentelemetry-instrumentation-threading>=0.48b0 (from synapseclient->neuralfetch[quickstart]~=0.5.0->neuralbench==0.5.0->universal-brain)
+20.2s 252 Downloading opentelemetry_instrumentation_threading-0.67b2-py3-none-any.whl.metadata (2.2 kB)
+20.2s 253 Collecting opentelemetry-instrumentation-urllib>=0.48b0 (from synapseclient->neuralfetch[quickstart]~=0.5.0->neuralbench==0.5.0->universal-brain)
+20.2s 254 Downloading opentelemetry_instrumentation_urllib-0.67b2-py3-none-any.whl.metadata (3.5 kB)
+20.3s 255 Requirement already satisfied: nest-asyncio~=1.6.0 in /usr/local/lib/python3.13/dist-packages (from synapseclient->neuralfetch[quickstart]~=0.5.0->neuralbench==0.5.0->universal-brain) (1.6.0)
+20.3s 256 Collecting asyncio-atexit~=1.0.1 (from synapseclient->neuralfetch[quickstart]~=0.5.0->neuralbench==0.5.0->universal-brain)
+20.3s 257 Downloading asyncio_atexit-1.0.1-py3-none-any.whl.metadata (1.5 kB)
+20.4s 258 Collecting async-lru~=2.0.4 (from synapseclient->neuralfetch[quickstart]~=0.5.0->neuralbench==0.5.0->universal-brain)
+20.4s 259 Downloading async_lru-2.0.5-py3-none-any.whl.metadata (4.5 kB)
+20.6s 260 Collecting psutil (from peft>=0.13->neuralbench==0.5.0->universal-brain)
+20.6s 261 Downloading psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl.metadata (22 kB)
+20.6s 262 Requirement already satisfied: cryptography>=50.0.0 in /usr/local/lib/python3.13/dist-packages (from synapseclient->neuralfetch[quickstart]~=0.5.0->neuralbench==0.5.0->universal-brain) (50.0.2)
+20.6s 263 Requirement already satisfied: wrapt<3,>=1.10 in /usr/local/lib/python3.13/dist-packages (from deprecated<2.0,>=1.2.4->synapseclient->neuralfetch[quickstart]~=0.5.0->neuralbench==0.5.0->universal-brain) (2.5.1)
+20.6s 264 Requirement already satisfied: googleapis-common-protos~=1.52 in /usr/local/lib/python3.13/dist-packages (from opentelemetry-exporter-otlp-proto-http>=1.21.0->synapseclient->neuralfetch[quickstart]~=0.5.0->neuralbench==0.5.0->universal-brain) (1.76.0)
+20.7s 265 Collecting opentelemetry-exporter-http-transport==0.67b2 (from opentelemetry-exporter-http-transport[requests]==0.67b2->opentelemetry-exporter-otlp-proto-http>=1.21.0->synapseclient->neuralfetch[quickstart]~=0.5.0->neuralbench==0.5.0->universal-brain)
+20.7s 266 Downloading opentelemetry_exporter_http_transport-0.67b2-py3-none-any.whl.metadata (2.9 kB)
+20.7s 267 Collecting opentelemetry-exporter-otlp-common==0.67b2 (from opentelemetry-exporter-otlp-proto-http>=1.21.0->synapseclient->neuralfetch[quickstart]~=0.5.0->neuralbench==0.5.0->universal-brain)
+20.7s 268 Downloading opentelemetry_exporter_otlp_common-0.67b2-py3-none-any.whl.metadata (2.0 kB)
+20.8s 269 Collecting opentelemetry-exporter-otlp-proto-common==1.46.2 (from opentelemetry-exporter-otlp-proto-http>=1.21.0->synapseclient->neuralfetch[quickstart]~=0.5.0->neuralbench==0.5.0->universal-brain)
+20.8s 270 Downloading opentelemetry_exporter_otlp_proto_common-1.46.2-py3-none-any.whl.metadata (1.9 kB)
+20.9s 271 Collecting opentelemetry-proto==1.46.2 (from opentelemetry-exporter-otlp-proto-http>=1.21.0->synapseclient->neuralfetch[quickstart]~=0.5.0->neuralbench==0.5.0->universal-brain)
+20.9s 272 Downloading opentelemetry_proto-1.46.2-py3-none-any.whl.metadata (2.4 kB)
+21.0s 273 Collecting opentelemetry-sdk>=1.21.0 (from synapseclient->neuralfetch[quickstart]~=0.5.0->neuralbench==0.5.0->universal-brain)
+21.0s 274 Downloading opentelemetry_sdk-1.46.2-py3-none-any.whl.metadata (1.7 kB)
+21.1s 275 Collecting opentelemetry-api>=1.21.0 (from synapseclient->neuralfetch[quickstart]~=0.5.0->neuralbench==0.5.0->universal-brain)
+21.1s 276 Downloading opentelemetry_api-1.46.2-py3-none-any.whl.metadata (1.5 kB)
+21.2s 277 Collecting opentelemetry-semantic-conventions==0.67b2 (from opentelemetry-sdk>=1.21.0->synapseclient->neuralfetch[quickstart]~=0.5.0->neuralbench==0.5.0->universal-brain)
+21.2s 278 Downloading opentelemetry_semantic_conventions-0.67b2-py3-none-any.whl.metadata (2.5 kB)
+21.3s 279 Collecting opentelemetry-instrumentation==0.67b2 (from opentelemetry-instrumentation-httpx>=0.48b0->synapseclient->neuralfetch[quickstart]~=0.5.0->neuralbench==0.5.0->universal-brain)
+21.3s 280 Downloading opentelemetry_instrumentation-0.67b2-py3-none-any.whl.metadata (7.2 kB)
+21.3s 281 Collecting opentelemetry-util-http==0.67b2 (from opentelemetry-instrumentation-httpx>=0.48b0->synapseclient->neuralfetch[quickstart]~=0.5.0->neuralbench==0.5.0->universal-brain)
+21.4s 282 Downloading opentelemetry_util_http-0.67b2-py3-none-any.whl.metadata (2.6 kB)
+21.4s 283 Requirement already satisfied: absl-py>=0.4 in /usr/local/lib/python3.13/dist-packages (from tensorboard->torchtitan<0.3,>=0.2.2->neuraltrain==0.5.0->neuraltrain[pretrain]==0.5.0->universal-brain) (2.0.0)
+21.4s 284 Requirement already satisfied: grpcio<2.0,>=1.74.0 in /usr/local/lib/python3.13/dist-packages (from tensorboard->torchtitan<0.3,>=0.2.2->neuraltrain==0.5.0->neuraltrain[pretrain]==0.5.0->universal-brain) (1.85.1)
+21.4s 285 Requirement already satisfied: markdown>=2.6.8 in /usr/local/lib/python3.13/dist-packages (from tensorboard->torchtitan<0.3,>=0.2.2->neuraltrain==0.5.0->neuraltrain[pretrain]==0.5.0->universal-brain) (3.11.2)
+21.4s 286 Requirement already satisfied: tensorboard-data-server<0.8.0,>=0.7.0 in /usr/local/lib/python3.13/dist-packages (from tensorboard->torchtitan<0.3,>=0.2.2->neuraltrain==0.5.0->neuraltrain[pretrain]==0.5.0->universal-brain) (0.7.2)
+21.4s 287 Requirement already satisfied: werkzeug>=1.0.1 in /usr/local/lib/python3.13/dist-packages (from tensorboard->torchtitan<0.3,>=0.2.2->neuraltrain==0.5.0->neuraltrain[pretrain]==0.5.0->universal-brain) (3.1.9)
+21.4s 288 Requirement already satisfied: docstring-parser>=0.16 in /usr/local/lib/python3.13/dist-packages (from tyro->neuraltrain==0.5.0->neuraltrain[pretrain]==0.5.0->universal-brain) (0.18.0)
+21.4s 289 Requirement already satisfied: typeguard>=4.0.0 in /usr/local/lib/python3.13/dist-packages (from tyro->neuraltrain==0.5.0->neuraltrain[pretrain]==0.5.0->universal-brain) (4.6.0)
+21.5s 290 Downloading universal_brain-0.1.1-py3-none-any.whl (103 kB)
+21.5s 291 Downloading neuralbench-0.5.0-py3-none-any.whl (885 kB)
+21.6s 292 [?25l   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m0.0/885.9 kB[0m [31m?[0m eta [36m-:--:--[0m[2K   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m885.9/885.9 kB[0m [31m19.1 MB/s[0m  [33m0:00:00[0m
+21.6s 293 [?25hDownloading neuralfetch-0.5.0-py3-none-any.whl (683 kB)
+21.6s 294 [?25l   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m0.0/683.8 kB[0m [31m?[0m eta [36m-:--:--[0m[2K   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m683.8/683.8 kB[0m [31m14.4 MB/s[0m  [33m0:00:00[0m
+21.6s 295 [?25hDownloading neuralset-0.5.0-py3-none-any.whl (413 kB)
+21.9s 296 Downloading neuraltrain-0.5.0-py3-none-any.whl (508 kB)
+21.9s 297 Downloading exca-0.6.2-py3-none-any.whl (218 kB)
+22.0s 298 Downloading torchtitan-0.2.2-py3-none-any.whl (450 kB)
+22.0s 299 Downloading braindecode-2.1.0-py3-none-any.whl (1.1 MB)
+22.0s 300 [?25l   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m0.0/1.1 MB[0m [31m?[0m eta [36m-:--:--[0m[2K   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1.1/1.1 MB[0m [31m20.4 MB/s[0m  [33m0:00:00[0m
+22.1s 301 [?25hDownloading mne_bids-0.21.0-py3-none-any.whl (214 kB)
+22.1s 302 Downloading openneuro_py-2026.9.1-py3-none-any.whl (49 kB)
+22.1s 303 Downloading niquests-3.21.6-py3-none-any.whl (233 kB)
+22.2s 304 Downloading urllib3_future-2.25.912-py3-none-any.whl (923 kB)
+22.2s 305 [?25l   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m0.0/923.4 kB[0m [31m?[0m eta [36m-:--:--[0m[2K   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m923.4/923.4 kB[0m [31m24.8 MB/s[0m  [33m0:00:00[0m
+22.2s 306 [?25hDownloading jh2-5.0.15-cp311-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (407 kB)
+22.3s 307 Downloading qh3-2.1.2-cp37-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (2.5 MB)
+22.3s 308 [?25l   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m0.0/2.5 MB[0m [31m?[0m eta [36m-:--:--[0m[2K   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m2.5/2.5 MB[0m [31m51.7 MB/s[0m  [33m0:00:00[0m
+22.3s 309 [?25hDownloading wassima-2.1.5-py3-none-any.whl (132 kB)
+22.4s 310 Downloading osfclient-0.0.5-py2.py3-none-any.whl (39 kB)
+22.4s 311 Downloading pybv-0.8.1-py3-none-any.whl (16 kB)
+22.5s 312 Downloading pyriemann-0.12-py2.py3-none-any.whl (153 kB)
+22.5s 313 Downloading array_api_compat-1.16.0-py3-none-any.whl (81 kB)
+22.5s 314 Downloading array_api_extra-0.12.0-py3-none-any.whl (121 kB)
+22.6s 315 Downloading skorch-1.4.0-py3-none-any.whl (271 kB)
+22.6s 316 Downloading submitit-1.5.4-py3-none-any.whl (76 kB)
+22.6s 317 Downloading tomli-2.5.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (283 kB)
+22.7s 318 Downloading vector_quantize_pytorch-1.34.5-py3-none-any.whl (85 kB)
+22.7s 319 Downloading einx-0.4.3-py3-none-any.whl (163 kB)
+22.8s 320 Downloading torch_einops_utils-0.2.11-py3-none-any.whl (39 kB)
+22.8s 321 Downloading wcmatch-13.0.2-py3-none-any.whl (59 kB)
+22.8s 322 Downloading bracex-3.4-py3-none-any.whl (15 kB)
+22.8s 323 Downloading wfdb-6.3.0-py3-none-any.whl (310 kB)
+22.9s 324 Downloading physionet-0.11.0-py3-none-any.whl (115 kB)
+22.9s 325 Downloading zarr-3.5.0-py3-none-any.whl (437 kB)
+23.0s 326 Downloading donfig-0.8.1.post1-py3-none-any.whl (21 kB)
+23.0s 327 Downloading msgspec-0.23.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (236 kB)
+23.0s 328 Downloading numcodecs-0.18.0-cp313-cp313-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (1.5 MB)
+23.1s 329 [?25l   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m0.0/1.5 MB[0m [31m?[0m eta [36m-:--:--[0m[2K   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m1.5/1.5 MB[0m [31m41.2 MB/s[0m  [33m0:00:00[0m
+23.1s 330 [?25hDownloading adjusttext-1.4.0-py3-none-any.whl (13 kB)
+23.1s 331 Downloading awscli-1.46.3-py3-none-any.whl (20.2 MB)
+23.3s 332 [?25l   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m0.0/20.2 MB[0m [31m?[0m eta [36m-:--:--[0m[2K   [91m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[91m╸[0m [32m20.2/20.2 MB[0m [31m147.6 MB/s[0m eta [36m0:00:01[0m[2K   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m20.2/20.2 MB[0m [31m96.5 MB/s[0m  [33m0:00:00[0m
+23.3s 333 [?25hDownloading docutils-0.19-py3-none-any.whl (570 kB)
+23.4s 334 [?25l   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m0.0/570.5 kB[0m [31m?[0m eta [36m-:--:--[0m[2K   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m570.5/570.5 kB[0m [31m14.6 MB/s[0m  [33m0:00:00[0m
+23.4s 335 [?25hDownloading rsa-4.7.2-py3-none-any.whl (34 kB)
+23.4s 336 Downloading docstring_inheritance-3.0.0-py3-none-any.whl (26 kB)
+23.4s 337 Downloading loguru-0.8.0-py3-none-any.whl (69 kB)
+23.5s 338 Downloading lightning-2.6.1-py3-none-any.whl (853 kB)
+23.5s 339 [?25l   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m0.0/853.6 kB[0m [31m?[0m eta [36m-:--:--[0m[2K   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m853.6/853.6 kB[0m [31m30.2 MB/s[0m  [33m0:00:00[0m
+23.5s 340 [?25hDownloading praatio-6.2.2-py3-none-any.whl (82 kB)
+23.5s 341 Downloading pyunpack-0.3-py2.py3-none-any.whl (4.1 kB)
+23.6s 342 Downloading EasyProcess-1.1-py3-none-any.whl (8.7 kB)
+23.6s 343 Downloading entrypoint2-1.1-py2.py3-none-any.whl (9.9 kB)
+23.6s 344 Downloading rapidfuzz-4.0.1-cp313-cp313-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (3.1 MB)
+23.7s 345 [?25l   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m0.0/3.1 MB[0m [31m?[0m eta [36m-:--:--[0m[2K   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m3.1/3.1 MB[0m [31m67.0 MB/s[0m  [33m0:00:00[0m
+23.7s 346 [?25hDownloading synapseclient-4.15.0-py3-none-any.whl (938 kB)
+23.7s 347 [?25l   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m0.0/938.5 kB[0m [31m?[0m eta [36m-:--:--[0m[2K   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m938.5/938.5 kB[0m [31m25.8 MB/s[0m  [33m0:00:00[0m
+23.7s 348 [?25hDownloading async_lru-2.0.5-py3-none-any.whl (6.1 kB)
+23.8s 349 Downloading asyncio_atexit-1.0.1-py3-none-any.whl (3.8 kB)
+23.8s 350 Downloading deprecated-1.3.1-py2.py3-none-any.whl (11 kB)
+23.8s 351 Downloading opentelemetry_exporter_otlp_proto_http-1.46.2-py3-none-any.whl (22 kB)
+23.9s 352 Downloading opentelemetry_exporter_http_transport-0.67b2-py3-none-any.whl (14 kB)
+23.9s 353 Downloading opentelemetry_exporter_otlp_common-0.67b2-py3-none-any.whl (12 kB)
+23.9s 354 Downloading opentelemetry_exporter_otlp_proto_common-1.46.2-py3-none-any.whl (15 kB)
+23.9s 355 Downloading opentelemetry_proto-1.46.2-py3-none-any.whl (72 kB)
+24.0s 356 Downloading opentelemetry_sdk-1.46.2-py3-none-any.whl (143 kB)
+24.0s 357 Downloading opentelemetry_api-1.46.2-py3-none-any.whl (66 kB)
+24.0s 358 Downloading opentelemetry_semantic_conventions-0.67b2-py3-none-any.whl (223 kB)
+24.1s 359 Downloading opentelemetry_instrumentation_httpx-0.67b2-py3-none-any.whl (18 kB)
+24.1s 360 Downloading opentelemetry_instrumentation-0.67b2-py3-none-any.whl (38 kB)
+24.1s 361 Downloading opentelemetry_util_http-0.67b2-py3-none-any.whl (8.9 kB)
+24.2s 362 Downloading opentelemetry_instrumentation_requests-0.67b2-py3-none-any.whl (13 kB)
+24.2s 363 Downloading opentelemetry_instrumentation_threading-0.67b2-py3-none-any.whl (8.5 kB)
+24.2s 364 Downloading opentelemetry_instrumentation_urllib-0.67b2-py3-none-any.whl (13 kB)
+24.3s 365 Downloading psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl (155 kB)
+24.3s 366 Downloading tyro-1.0.17-py3-none-any.whl (217 kB)
+24.3s 367 Downloading vit_pytorch-1.27.5-py3-none-any.whl (244 kB)
+26.7s 368 Installing collected packages: entrypoint2, easyprocess, wassima, tomli, submitit, rsa, rapidfuzz, qh3, pyunpack, pybv, psutil, praatio, opentelemetry-util-http, opentelemetry-proto, opentelemetry-api, numcodecs, msgspec, loguru, jh2, donfig, docutils, docstring_inheritance, deprecated, bracex, asyncio-atexit, async-lru, array-api-compat, zarr, wcmatch, urllib3-future, tyro, osfclient, opentelemetry-semantic-conventions, opentelemetry-exporter-otlp-proto-common, opentelemetry-exporter-http-transport, einx, awscli, array-api-extra, skorch, pyriemann, opentelemetry-sdk, opentelemetry-instrumentation, niquests, exca, adjustText, opentelemetry-instrumentation-urllib, opentelemetry-instrumentation-threading, opentelemetry-instrumentation-requests, opentelemetry-instrumentation-httpx, opentelemetry-exporter-otlp-common, openneuro-py, mne_bids, torch-einops-utils, physionet, opentelemetry-exporter-otlp-proto-http, neuralset, wfdb, vit_pytorch, vector-quantize-pytorch, torchtitan, synapseclient, neuralfetch, neuraltrain, lightning, braindecode, neuralbench, universal-brain
+27.0s 369 [?25l[2K   [91m━[0m[91m╸[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m 3/67[0m [tomli][2K  Attempting uninstall: rsa
+27.0s 370 [91m━[0m[91m╸[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m 3/67[0m [tomli][2K    Found existing installation: rsa 4.9.1
+27.0s 371 [91m━[0m[91m╸[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m 3/67[0m [tomli][2K    Uninstalling rsa-4.9.1:
+27.1s 372 [91m━[0m[91m╸[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m 3/67[0m [tomli][2K   [91m━━[0m[91m╸[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m 5/67[0m [rsa][2K      Successfully uninstalled rsa-4.9.1
+27.4s 373 [91m━━[0m[91m╸[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m 5/67[0m [rsa][2K   [91m━━━[0m[91m╸[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m 6/67[0m [rapidfuzz][2K  Attempting uninstall: psutil
+27.4s 374 [91m━━━[0m[91m╸[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m 6/67[0m [rapidfuzz][2K   [91m━━━━━[0m[91m╸[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m10/67[0m [psutil][2K    Found existing installation: psutil 5.9.5
+27.4s 375 [91m━━━━━[0m[91m╸[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m10/67[0m [psutil][2K    Uninstalling psutil-5.9.5:
+27.4s 376 [91m━━━━━[0m[91m╸[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m10/67[0m [psutil][2K      Successfully uninstalled psutil-5.9.5
+27.6s 377 [91m━━━━━[0m[91m╸[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m10/67[0m [psutil][2K   [91m━━━━━━[0m[91m╸[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m11/67[0m [praatio][2K  Attempting uninstall: opentelemetry-api
+27.7s 378 [91m━━━━━━[0m[91m╸[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m11/67[0m [praatio][2K    Found existing installation: opentelemetry-api 1.42.1
+27.7s 379 [91m━━━━━━[0m[91m╸[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m11/67[0m [praatio][2K    Uninstalling opentelemetry-api-1.42.1:
+27.8s 380 [91m━━━━━━[0m[91m╸[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m11/67[0m [praatio][2K   [91m━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m14/67[0m [opentelemetry-api][2K      Successfully uninstalled opentelemetry-api-1.42.1
+28.2s 381 [91m━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m14/67[0m [opentelemetry-api][2K   [91m━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m14/67[0m [opentelemetry-api][2K   [91m━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m17/67[0m [loguru][2K  Attempting uninstall: docutils
+28.2s 382 [91m━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m17/67[0m [loguru][2K   [91m━━━━━━━━━━━[0m[91m╸[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m20/67[0m [docutils][2K    Found existing installation: docutils 0.21.2
+28.3s 383 [91m━━━━━━━━━━━[0m[91m╸[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m20/67[0m [docutils][2K    Uninstalling docutils-0.21.2:
+28.6s 384 [91m━━━━━━━━━━━[0m[91m╸[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m20/67[0m [docutils][2K   [91m━━━━━━━━━━━[0m[91m╸[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m20/67[0m [docutils][2K   [91m━━━━━━━━━━━[0m[91m╸[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m20/67[0m [docutils][2K      Successfully uninstalled docutils-0.21.2
+29.0s 385 [91m━━━━━━━━━━━[0m[91m╸[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m20/67[0m [docutils][2K   [91m━━━━━━━━━━━[0m[91m╸[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m20/67[0m [docutils][2K   [91m━━━━━━━━━━━[0m[91m╸[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m20/67[0m [docutils][2K  Attempting uninstall: deprecated
+29.0s 386 [91m━━━━━━━━━━━[0m[91m╸[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m20/67[0m [docutils][2K    Found existing installation: Deprecated 3.0.1
+29.0s 387 [91m━━━━━━━━━━━[0m[91m╸[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m20/67[0m [docutils][2K    Uninstalling Deprecated-3.0.1:
+29.0s 388 [91m━━━━━━━━━━━[0m[91m╸[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m20/67[0m [docutils][2K      Successfully uninstalled Deprecated-3.0.1
+29.1s 389 [91m━━━━━━━━━━━[0m[91m╸[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m20/67[0m [docutils][2K   [91m━━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m24/67[0m [asyncio-atexit][2K  Attempting uninstall: async-lru
+29.1s 390 [91m━━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m24/67[0m [asyncio-atexit][2K    Found existing installation: async-lru 2.4.0
+29.1s 391 [91m━━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m24/67[0m [asyncio-atexit][2K    Uninstalling async-lru-2.4.0:
+29.1s 392 [91m━━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m24/67[0m [asyncio-atexit][2K      Successfully uninstalled async-lru-2.4.0
+30.6s 393 [91m━━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m24/67[0m [asyncio-atexit][2K   [91m━━━━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━[0m [32m27/67[0m [zarr][2K   [91m━━━━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━━[0m [32m27/67[0m [zarr][2K   [91m━━━━━━━━━━━━━━━━[0m[91m╸[0m[90m━━━━━━━━━━━━━━━━━━━━━━━[0m [32m28/67[0m [wcmatch][2K   [91m━━━━━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━[0m [32m29/67[0m [urllib3-future][2K   [91m━━━━━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━[0m [32m29/67[0m [urllib3-future][2K   [91m━━━━━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━[0m [32m29/67[0m [urllib3-future][2K   [91m━━━━━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━━━━━[0m [32m29/67[0m [urllib3-future][2K   [91m━━━━━━━━━━━━━━━━━[0m[91m╸[0m[90m━━━━━━━━━━━━━━━━━━━━━━[0m [32m30/67[0m [tyro][2K   [91m━━━━━━━━━━━━━━━━━━[0m[91m╸[0m[90m━━━━━━━━━━━━━━━━━━━━━[0m [32m31/67[0m [osfclient][2K  Attempting uninstall: opentelemetry-semantic-conventions
+30.7s 394 [91m━━━━━━━━━━━━━━━━━━[0m[91m╸[0m[90m━━━━━━━━━━━━━━━━━━━━━[0m [32m31/67[0m [osfclient][2K    Found existing installation: opentelemetry-semantic-conventions 0.63b1
+30.7s 395 [91m━━━━━━━━━━━━━━━━━━[0m[91m╸[0m[90m━━━━━━━━━━━━━━━━━━━━━[0m [32m31/67[0m [osfclient][2K    Uninstalling opentelemetry-semantic-conventions-0.63b1:
+30.8s 396 [91m━━━━━━━━━━━━━━━━━━[0m[91m╸[0m[90m━━━━━━━━━━━━━━━━━━━━━[0m [32m31/67[0m [osfclient][2K      Successfully uninstalled opentelemetry-semantic-conventions-0.63b1
+34.2s 397 [91m━━━━━━━━━━━━━━━━━━[0m[91m╸[0m[90m━━━━━━━━━━━━━━━━━━━━━[0m [32m31/67[0m [osfclient][2K   [91m━━━━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━[0m [32m32/67[0m [opentelemetry-semantic-conventions][2K   [91m━━━━━━━━━━━━━━━[0m[91m╸[0m[90m━━━━━━━━━━━━━━━[0m [32m34/67[0m [opentelemetry-exporter-http-transport][2K   [91m━━━━━━━━━━━━━━━━━━━━[0m[91m╸[0m[90m━━━━━━━━━━━━━━━━━━━[0m [32m35/67[0m [einx][2K   [91m━━━━━━━━━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━[0m [32m36/67[0m [awscli][2K   [91m━━━━━━━━━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━[0m [32m36/67[0m [awscli][2K   [91m━━━━━━━━━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━[0m [32m36/67[0m [awscli][2K   [91m━━━━━━━━━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━[0m [32m36/67[0m [awscli][2K   [91m━━━━━━━━━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━[0m [32m36/67[0m [awscli][2K   [91m━━━━━━━━━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━[0m [32m36/67[0m [awscli][2K   [91m━━━━━━━━━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━[0m [32m36/67[0m [awscli][2K   [91m━━━━━━━━━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━[0m [32m36/67[0m [awscli][2K   [91m━━━━━━━━━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━[0m [32m36/67[0m [awscli][2K   [91m━━━━━━━━━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━[0m [32m36/67[0m [awscli][2K   [91m━━━━━━━━━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━[0m [32m36/67[0m [awscli][2K   [91m━━━━━━━━━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━[0m [32m36/67[0m [awscli][2K   [91m━━━━━━━━━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━[0m [32m36/67[0m [awscli][2K   [91m━━━━━━━━━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━━[0m [32m36/67[0m [awscli][2K   [91m━━━━━━━━━━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━━━━[0m [32m37/67[0m [array-api-extra][2K   [91m━━━━━━━━━━━━━━━━━━━━━━[0m[91m╸[0m[90m━━━━━━━━━━━━━━━━━[0m [32m38/67[0m [skorch][2K   [91m━━━━━━━━━━━━━━━━━━━━━━[0m[91m╸[0m[90m━━━━━━━━━━━━━━━━━[0m [32m38/67[0m [skorch][2K  Attempting uninstall: opentelemetry-sdk
+34.2s 398 [91m━━━━━━━━━━━━━━━━━━━━━━[0m[91m╸[0m[90m━━━━━━━━━━━━━━━━━[0m [32m38/67[0m [skorch][2K    Found existing installation: opentelemetry-sdk 1.42.1
+34.2s 399 [91m━━━━━━━━━━━━━━━━━━━━━━[0m[91m╸[0m[90m━━━━━━━━━━━━━━━━━[0m [32m38/67[0m [skorch][2K    Uninstalling opentelemetry-sdk-1.42.1:
+34.3s 400 [91m━━━━━━━━━━━━━━━━━━━━━━[0m[91m╸[0m[90m━━━━━━━━━━━━━━━━━[0m [32m38/67[0m [skorch][2K   [91m━━━━━━━━━━━━━━━━━━━━━━━[0m[91m╸[0m[90m━━━━━━━━━━━━━━━━[0m [32m40/67[0m [opentelemetry-sdk][2K      Successfully uninstalled opentelemetry-sdk-1.42.1
+39.9s 401 [91m━━━━━━━━━━━━━━━━━━━━━━━[0m[91m╸[0m[90m━━━━━━━━━━━━━━━━[0m [32m40/67[0m [opentelemetry-sdk][2K   [91m━━━━━━━━━━━━━━━━━━━━━━━[0m[91m╸[0m[90m━━━━━━━━━━━━━━━━[0m [32m40/67[0m [opentelemetry-sdk][2K   [91m━━━━━━━━━━━━━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━━━━━━━[0m [32m42/67[0m [niquests][2K   [91m━━━━━━━━━━━━━━━━━━━━━━━━━[0m[91m╸[0m[90m━━━━━━━━━━━━━━[0m [32m43/67[0m [exca][2K   [91m━━━━━━━━━━━━━━━━━━━━━━━━━[0m[91m╸[0m[90m━━━━━━━━━━━━━━[0m [32m43/67[0m [exca][2K   [91m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[91m╸[0m[90m━━━━━━━━━━[0m [32m50/67[0m [openneuro-py][2K   [91m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━━━[0m [32m52/67[0m [torch-einops-utils][2K   [91m━━━━━━━━━━━━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━[0m [32m54/67[0m [opentelemetry-exporter-otlp-proto-http][2K   [91m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[91m╸[0m[90m━━━━━━━[0m [32m55/67[0m [neuralset][2K   [91m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[91m╸[0m[90m━━━━━━━[0m [32m55/67[0m [neuralset][2K   [91m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━━[0m [32m56/67[0m [wfdb][2K   [91m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━━[0m [32m57/67[0m [vit_pytorch][2K   [91m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[91m╸[0m[90m━━━━━[0m [32m58/67[0m [vector-quantize-pytorch][2K   [91m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━[0m [32m59/67[0m [torchtitan][2K   [91m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━━[0m [32m59/67[0m [torchtitan][2K   [91m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[91m╸[0m[90m━━━━[0m [32m60/67[0m [synapseclient][2K   [91m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[91m╸[0m[90m━━━━[0m [32m60/67[0m [synapseclient][2K   [91m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[91m╸[0m[90m━━━━[0m [32m60/67[0m [synapseclient][2K   [91m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━[0m [32m61/67[0m [neuralfetch][2K   [91m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━[0m [32m61/67[0m [neuralfetch][2K   [91m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[90m╺[0m[90m━━━[0m [32m61/67[0m [neuralfetch][2K   [91m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[90m╺[0m[90m━━[0m [32m62/67[0m [neuraltrain][2K   [91m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[90m╺[0m[90m━━[0m [32m62/67[0m [neuraltrain][2K   [91m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[91m╸[0m[90m━━[0m [32m63/67[0m [lightning][2K   [91m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[91m╸[0m[90m━━[0m [32m63/67[0m [lightning][2K   [91m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[91m╸[0m[90m━━[0m [32m63/67[0m [lightning][2K   [91m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[90m╺[0m[90m━[0m [32m64/67[0m [braindecode][2K   [91m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[90m╺[0m[90m━[0m [32m64/67[0m [braindecode][2K   [91m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[90m╺[0m[90m━[0m [32m64/67[0m [braindecode][2K   [91m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[90m╺[0m[90m━[0m [32m64/67[0m [braindecode][2K   [91m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[91m╸[0m[90m━[0m [32m65/67[0m [neuralbench][2K   [91m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[91m╸[0m[90m━[0m [32m65/67[0m [neuralbench][2K   [91m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m[91m╸[0m[90m━[0m [32m65/67[0m [neuralbench][2K   [90m━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━[0m [32m67/67[0m [universal-brain]
+39.9s 402 [?25h[1A[2K[31mERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+39.9s 403 sphinx 8.2.3 requires docutils<0.22,>=0.20, but you have docutils 0.19 which is incompatible.
+39.9s 404 google-adk 2.7.1 requires opentelemetry-api<=1.42.1,>=1.39, but you have opentelemetry-api 1.46.2 which is incompatible.
+39.9s 405 google-adk 2.7.1 requires opentelemetry-sdk<=1.42.1,>=1.39, but you have opentelemetry-sdk 1.46.2 which is incompatible.[0m[31m
+39.9s 406 [0mSuccessfully installed adjustText-1.4.0 array-api-compat-1.16.0 array-api-extra-0.12.0 async-lru-2.0.5 asyncio-atexit-1.0.1 awscli-1.46.3 bracex-3.4 braindecode-2.1.0 deprecated-1.3.1 docstring_inheritance-3.0.0 docutils-0.19 donfig-0.8.1.post1 easyprocess-1.1 einx-0.4.3 entrypoint2-1.1 exca-0.6.2 jh2-5.0.15 lightning-2.6.1 loguru-0.8.0 mne_bids-0.21.0 msgspec-0.23.0 neuralbench-0.5.0 neuralfetch-0.5.0 neuralset-0.5.0 neuraltrain-0.5.0 niquests-3.21.6 numcodecs-0.18.0 openneuro-py-2026.9.1 opentelemetry-api-1.46.2 opentelemetry-exporter-http-transport-0.67b2 opentelemetry-exporter-otlp-common-0.67b2 opentelemetry-exporter-otlp-proto-common-1.46.2 opentelemetry-exporter-otlp-proto-http-1.46.2 opentelemetry-instrumentation-0.67b2 opentelemetry-instrumentation-httpx-0.67b2 opentelemetry-instrumentation-requests-0.67b2 opentelemetry-instrumentation-threading-0.67b2 opentelemetry-instrumentation-urllib-0.67b2 opentelemetry-proto-1.46.2 opentelemetry-sdk-1.46.2 opentelemetry-semantic-conventions-0.67b2 opentelemetry-util-http-0.67b2 osfclient-0.0.5 physionet-0.11.0 praatio-6.2.2 psutil-7.2.2 pybv-0.8.1 pyriemann-0.12 pyunpack-0.3 qh3-2.1.2 rapidfuzz-4.0.1 rsa-4.7.2 skorch-1.4.0 submitit-1.5.4 synapseclient-4.15.0 tomli-2.5.0 torch-einops-utils-0.2.11 torchtitan-0.2.2 tyro-1.0.17 universal-brain-0.1.1 urllib3-future-2.25.912 vector-quantize-pytorch-1.34.5 vit_pytorch-1.27.5 wassima-2.1.5 wcmatch-13.0.2 wfdb-6.3.0 zarr-3.5.0
+40.6s 407 Note: you may need to restart the kernel to use updated packages.
+80.4s 408 universal_brain is installed
+130.1s 409 People: 16 | windows: 9056 | can shift: 8736
+130.6s 410 [32m2026-12-24 15:01:25.947 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+130.6s 411 
+130.6s 412 [32m2026-12-24 15:01:25.947 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+130.6s 413 [32m2026-12-24 15:01:25.949 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+130.6s 414 
+130.6s 415 [32m2026-12-24 15:01:25.949 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+130.6s 416 [32m2026-12-24 15:01:25.950 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+130.6s 417 
+130.6s 418 [32m2026-12-24 15:01:25.950 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+130.6s 419 [32m2026-12-24 15:01:25.953 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+130.6s 420 
+130.6s 421 [32m2026-12-24 15:01:25.953 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+150.4s 422 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+150.4s 423 I0000 00:00:1798124505.620493      23 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+150.6s 424 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+150.6s 425 I0000 00:00:1798124505.620493      23 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+150.6s 426 
+150.6s 427 WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+150.6s 428 I0000 00:00:1798124505.620493      23 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+153.7s 429 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+153.7s 430 
+153.7s 431 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+156.3s 432 [32m2026-12-24 15:01:51.647 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+156.3s 433 
+156.3s 434 [32m2026-12-24 15:01:51.647 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+156.3s 435 [32m2026-12-24 15:01:51.649 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+156.3s 436 
+156.3s 437 [32m2026-12-24 15:01:51.649 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+156.3s 438 [32m2026-12-24 15:01:51.650 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+156.3s 439 
+156.3s 440 [32m2026-12-24 15:01:51.650 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+156.3s 441 [32m2026-12-24 15:01:51.652 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+156.3s 442 
+156.3s 443 [32m2026-12-24 15:01:51.652 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+356.9s 444 test part 1 | pass 1: validation 51.3%
+555.6s 445 test part 1 | pass 2: validation 57.1%
+754.6s 446 test part 1 | pass 3: validation 58.8%
+953.9s 447 test part 1 | pass 4: validation 61.6%
+1153.2s 448 test part 1 | pass 5: validation 66.0%
+1352.4s 449 test part 1 | pass 6: validation 65.6%
+1551.5s 450 test part 1 | pass 7: validation 64.7%
+1750.5s 451 test part 1 | pass 8: validation 66.5%
+1949.7s 452 test part 1 | pass 9: validation 65.1%
+2148.5s 453 test part 1 | pass 10: validation 68.0%
+2347.6s 454 test part 1 | pass 11: validation 67.5%
+2546.7s 455 test part 1 | pass 12: validation 68.4%
+2745.5s 456 test part 1 | pass 13: validation 67.1%
+2944.6s 457 test part 1 | pass 14: validation 67.2%
+3143.9s 458 test part 1 | pass 15: validation 67.6%
+3342.9s 459 test part 1 | pass 16: validation 67.4%
+3343.0s 460 [32m2026-12-24 15:54:58.346 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+3343.0s 461 
+3343.0s 462 [32m2026-12-24 15:54:58.346 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+3343.0s 463 [32m2026-12-24 15:54:58.348 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+3343.0s 464 
+3343.0s 465 [32m2026-12-24 15:54:58.348 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+3343.0s 466 [32m2026-12-24 15:54:58.349 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+3343.0s 467 
+3343.0s 468 [32m2026-12-24 15:54:58.349 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+3343.0s 469 [32m2026-12-24 15:54:58.351 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+3343.0s 470 
+3343.0s 471 [32m2026-12-24 15:54:58.351 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+3343.1s 472 [32m2026-12-24 15:54:58.467 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+3343.1s 473 
+3343.1s 474 [32m2026-12-24 15:54:58.467 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+3343.1s 475 [32m2026-12-24 15:54:58.469 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+3343.1s 476 
+3343.1s 477 [32m2026-12-24 15:54:58.469 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+3343.1s 478 [32m2026-12-24 15:54:58.470 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+3343.1s 479 
+3343.1s 480 [32m2026-12-24 15:54:58.470 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+3343.1s 481 [32m2026-12-24 15:54:58.471 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+3343.1s 482 
+3343.1s 483 [32m2026-12-24 15:54:58.471 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+6667.0s 484 TEST PART 1: 12 passes, accuracy 65.6%, 109 min
+6667.2s 485 [32m2026-12-24 16:50:22.474 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+6667.2s 486 
+6667.2s 487 [32m2026-12-24 16:50:22.474 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+6667.2s 488 [32m2026-12-24 16:50:22.476 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+6667.2s 489 
+6667.2s 490 [32m2026-12-24 16:50:22.476 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+6667.2s 491 [32m2026-12-24 16:50:22.478 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+6667.2s 492 
+6667.2s 493 [32m2026-12-24 16:50:22.478 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+6667.2s 494 [32m2026-12-24 16:50:22.479 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+6667.2s 495 
+6667.2s 496 [32m2026-12-24 16:50:22.479 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+6667.3s 497 [32m2026-12-24 16:50:22.592 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+6667.3s 498 
+6667.3s 499 [32m2026-12-24 16:50:22.592 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+6667.3s 500 [32m2026-12-24 16:50:22.593 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+6667.3s 501 
+6667.3s 502 [32m2026-12-24 16:50:22.593 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+6667.3s 503 [32m2026-12-24 16:50:22.595 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+6667.3s 504 
+6667.3s 505 [32m2026-12-24 16:50:22.595 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+6667.3s 506 [32m2026-12-24 16:50:22.597 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+6667.3s 507 
+6667.3s 508 [32m2026-12-24 16:50:22.597 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+6866.1s 509 test part 2 | pass 1: validation 53.9%
+7065.0s 510 test part 2 | pass 2: validation 55.5%
+7263.8s 511 test part 2 | pass 3: validation 56.2%
+7462.2s 512 test part 2 | pass 4: validation 62.2%
+7661.0s 513 test part 2 | pass 5: validation 60.6%
+7859.8s 514 test part 2 | pass 6: validation 62.5%
+8058.4s 515 test part 2 | pass 7: validation 63.3%
+8257.1s 516 test part 2 | pass 8: validation 65.0%
+8455.9s 517 test part 2 | pass 9: validation 63.8%
+8654.5s 518 test part 2 | pass 10: validation 63.9%
+8852.9s 519 test part 2 | pass 11: validation 64.3%
+9051.5s 520 test part 2 | pass 12: validation 65.6%
+9249.9s 521 test part 2 | pass 13: validation 65.2%
+9448.6s 522 test part 2 | pass 14: validation 65.6%
+9647.3s 523 test part 2 | pass 15: validation 66.5%
+9845.8s 524 test part 2 | pass 16: validation 65.6%
+10044.7s 525 test part 2 | pass 17: validation 65.5%
+10243.4s 526 test part 2 | pass 18: validation 65.1%
+10441.9s 527 test part 2 | pass 19: validation 64.9%
+10442.0s 528 [32m2026-12-24 17:53:17.302 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+10442.0s 529 
+10442.0s 530 [32m2026-12-24 17:53:17.302 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+10442.0s 531 [32m2026-12-24 17:53:17.303 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+10442.0s 532 
+10442.0s 533 [32m2026-12-24 17:53:17.303 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+10442.0s 534 [32m2026-12-24 17:53:17.305 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+10442.0s 535 
+10442.0s 536 [32m2026-12-24 17:53:17.305 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+10442.0s 537 [32m2026-12-24 17:53:17.306 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+10442.0s 538 
+10442.0s 539 [32m2026-12-24 17:53:17.306 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+10442.1s 540 [32m2026-12-24 17:53:17.422 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+10442.1s 541 
+10442.1s 542 [32m2026-12-24 17:53:17.422 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+10442.1s 543 [32m2026-12-24 17:53:17.424 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+10442.1s 544 
+10442.1s 545 [32m2026-12-24 17:53:17.424 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+10442.1s 546 [32m2026-12-24 17:53:17.425 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+10442.1s 547 
+10442.1s 548 [32m2026-12-24 17:53:17.425 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+10442.1s 549 [32m2026-12-24 17:53:17.426 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+10442.1s 550 
+10442.1s 551 [32m2026-12-24 17:53:17.426 +00:00[0m | [33m[1mWARNING [0m | [36mvector_quantize_pytorch.vector_quantize_pytorch[0m:[36m__init__[0m:[36m393[0m - [33m[1m`threshold_ema_dead_code` is deprecated, please use `dead_code_threshold_ratio` (a ratio in [0, 1) of the mean cluster size, e.g. 0.1) instead[0m
+14602.0s 552 TEST PART 2: 15 passes, accuracy 68.0%, 132 min
+14602.0s 553 Saved /kaggle/working/finetune_12_windows.csv
+14608.0s 554 /usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\|'
+14608.0s 555 cells[i][c] = re.sub('\\\\\|', '|', cell)
+14608.1s 556 /usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\_'
+14608.1s 557 text = re.sub(r'_', '\_', text) # Escape underscores in display text
+14609.1s 558 [NbConvertApp] Converting notebook __notebook__.ipynb to notebook
+14609.3s 559 [NbConvertApp] Writing 119757 bytes to __notebook__.ipynb
+14612.2s 560 [NbConvertApp] Converting notebook __notebook__.ipynb to html
+14612.9s 561 [NbConvertApp] Writing 417388 bytes to __results__.html
